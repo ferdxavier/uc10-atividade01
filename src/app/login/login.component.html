@@ -1,0 +1,18 @@
+<main>
+    <section class="section-login">
+        <h2>Acesser o APP</h2>
+        <div class="col-auto">
+            <label for="input" class="">Email</label>
+            <input type="email" [(ngModel)]="email" class="form-control" id="inputEmail" placeholder="seu@email.com">
+        </div>
+        <div class="col-auto">
+            <label for="inputPassword" class="">Password</label>
+            <input type="password" [(ngModel)]="password" class="form-control" id="inputPassword"
+                placeholder="Password">
+        </div>
+        <span class="erroMsg" *ngIf="errorMessage">{{errorMessage}}</span>
+        <div class="col-auto">
+            <button type="submit" (click)="handleLogin()" class="btn btn-primary mb-3">Fazer login</button>
+        </div>
+    </section>
+</main>

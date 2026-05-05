@@ -1,0 +1,39 @@
+main{
+min-height: 500px;
+}
+
+#section-banner{
+min-height: 400px;
+}
+#section-banner img{
+height: 500px;
+}
+
+.section-products{
+    margin: 30px;
+}
+
+h1{
+    text-align: center;
+}
+
+.example-card {
+  margin: 1.5rem;
+  justify-content: space-between;
+}
+
+.example-card mat-card-actions{
+ margin: 0.5rem;
+}
+
+.section-products img{
+    height: 200px;
+}
+mat-card-actions {
+    margin-top: 10px;
+    justify-content: space-between;
+}
+mat-card-actions p {
+    color: brown;
+    font-size: x-large;
+}

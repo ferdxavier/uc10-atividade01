@@ -1,0 +1,43 @@
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 30rem;
+}
+h2{
+    text-align: center;
+}
+
+.erroMsg{
+    font-size: small;
+    color: red;
+        padding: 0.5rem;
+}
+
+.section-login{
+    border-radius: 8px;
+    padding: 1rem;
+    border: 2px solid #666;
+}
+
+.section-login .col-auto{
+    padding: 0.5rem;
+}
+
+.section-login label{
+    padding: 0.25rem;
+    color: #333;
+}
+
+.section-login .col-auto:last-child{
+   display: flex;
+}
+
+
+.section-login .col-auto:last-child button{
+width: 100%;
+}
+
+.btn:active{
+    transform: scale(0.95);
+}

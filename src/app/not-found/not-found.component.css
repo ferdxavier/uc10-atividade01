@@ -1,0 +1,28 @@
+main{
+    display: flex;
+    height: 30rem;
+    justify-content: center;
+    align-items: center;
+}
+
+main aside{
+    text-align: center;
+    background: blue;
+    padding: 3rem 1rem 3rem 1rem;
+    border-radius: 5px;
+}
+
+main aside h1{
+    font-weight: bold;
+    font-size: xx-large;
+    color: #f1f1f1;
+}
+main aside p{
+    color: #f1f1f1;
+}
+
+svg{
+    width: 30px;
+    height: 30px;
+    margin-bottom: 30px;
+}
